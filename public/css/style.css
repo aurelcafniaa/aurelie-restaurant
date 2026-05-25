@@ -1,0 +1,422 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f3e9;
+    display:flex;
+    color:#4b2e2e;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:linear-gradient(
+        180deg,
+        #5c1d1d,
+        #7a2525
+    );
+    padding:25px;
+    position:fixed;
+    box-shadow:4px 0 15px rgba(0,0,0,0.15);
+}
+
+.sidebar h2{
+    color:#fff8e7;
+    margin-bottom:35px;
+    font-size:24px;
+    text-align:center;
+    letter-spacing:1px;
+}
+
+.sidebar a{
+    display:block;
+    color:#fff8e7;
+    text-decoration:none;
+    padding:14px;
+    margin-bottom:12px;
+    border-radius:12px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+    transform:translateX(5px);
+}
+
+/* MAIN */
+
+.main-content{
+    margin-left:260px;
+    width:100%;
+    padding:25px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#fff8e7;
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.navbar h1{
+    color:#5c1d1d;
+}
+
+/* CARD */
+
+.card{
+    background:#fffaf0;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    border:1px solid #f1e4c3;
+}
+
+/* BUTTON */
+
+.btn{
+    padding:10px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+}
+
+.btn-primary{
+    background:#6e2c2c;
+    color:white;
+}
+
+.btn-success{
+    background:#15803d;
+    color:white;
+}
+
+.btn-warning{
+    background:#d97706;
+    color:white;
+}
+
+.btn-danger{
+    background:#dc2626;
+    color:white;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:15px;
+    background:#fffaf0;
+}
+
+table th,
+table td{
+    padding:16px;
+    border-bottom:1px solid #f1e4c3;
+    text-align:left;
+}
+
+table th{
+    background:#5c1d1d;
+    color:#fff8e7;
+}
+
+table tr:hover{
+    background:#fff3d6;
+    transition:0.3s;
+}
+
+/* FORM */
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:7px;
+    font-weight:500;
+    color:#5c1d1d;
+}
+
+.form-control{
+    width:100%;
+    padding:13px;
+    border:1px solid #e7d3b1;
+    border-radius:12px;
+    background:#fffdf8;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    outline:none;
+    border-color:#6e2c2c;
+    box-shadow:0 0 8px rgba(110,44,44,0.2);
+}
+
+/* STATUS */
+
+.status{
+    padding:8px 14px;
+    border-radius:30px;
+    color:white;
+    font-size:13px;
+    font-weight:600;
+}
+
+.waiting{
+    background:#7f1d1d;
+}
+
+.diproses{
+    background:#d97706;
+}
+
+.siap_disajikan{
+    background:#2563eb;
+}
+
+.diantar{
+    background:#7c3aed;
+}
+
+.selesai{
+    background:#15803d;
+}
+
+/* MENU IMAGE */
+
+.menu-image{
+    width:85px;
+    height:85px;
+    object-fit:cover;
+    border-radius:15px;
+    border:3px solid #f1e4c3;
+}
+
+/* TOAST */
+
+.toast-success{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#15803d;
+    color:white;
+    padding:16px 22px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.2);
+    z-index:9999;
+    animation:slideIn 0.5s ease;
+    transition:0.5s;
+}
+
+.toast-success button{
+    background:none;
+    border:none;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6e2c2c;
+    border-radius:10px;
+}
+
+/* ANIMATION */
+
+@keyframes slideIn{
+
+    from{
+        transform:translateX(100%);
+        opacity:0;
+    }
+
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+
+}
+
+/* ACTIVE SIDEBAR */
+
+.sidebar a.active{
+    background:rgba(255,255,255,0.2);
+    border-left:4px solid #fff8e7;
+}
+
+/* NAVBAR FLEX */
+
+.navbar-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* CLOCK */
+
+#clock{
+    text-align:right;
+    color:#5c1d1d;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* LOADING BUTTON */
+
+.loading{
+    opacity:0.7;
+    pointer-events:none;
+}
+
+/* MENU CARD */
+
+.menu-card{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    background:#fffdf8;
+    border:1px solid #f1e4c3;
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* TOTAL BOX */
+
+.total-box{
+    background:#5c1d1d;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.total-box h1{
+    margin-top:10px;
+    font-size:38px;
+}
+
+/* TABLE GRID */
+
+/* TABLE GRID */
+
+.table-grid{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(130px, 1fr));
+    gap:15px;
+}
+
+/* MEJA CARD */
+
+.meja-card{
+    padding:16px;
+    border-radius:16px;
+    color:white;
+    text-align:center;
+    transition:0.3s;
+    cursor:pointer;
+    min-height:120px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.15);
+}
+
+.meja-card:hover{
+    transform:translateY(-4px) scale(1.02);
+}
+
+/* REGULAR KOSONG */
+
+.meja-card.regular.kosong{
+    background:
+        linear-gradient(
+            135deg,
+            #1f1f1f,
+            #3a3a3a
+        );
+}
+
+/* VIP KOSONG */
+
+.meja-card.vip.kosong{
+    background:
+        linear-gradient(
+            135deg,
+            #c9a227,
+            #f5d76e
+        );
+
+    color:#3b2b00;
+}
+
+/* TERISI */
+
+.meja-card.terisi{
+    background:
+        linear-gradient(
+            135deg,
+            #7f1d1d,
+            #dc2626
+        );
+}
+
+/* TEXT */
+
+.meja-card h3{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.meja-card p{
+    font-size:13px;
+    margin-bottom:6px;
+}
+
+.meja-card span{
+    font-size:12px;
+    font-weight:bold;
+}
